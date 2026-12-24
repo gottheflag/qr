@@ -1,0 +1,51 @@
+:root {
+	color-scheme: dark;
+	font: 14px/1.5 system-ui, sans-serif;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	display: grid;
+	place-items: center;
+	background: #1b1b1b;
+	color: #eee;
+}
+
+main {
+	display: grid;
+	gap: 16px;
+	width: min(640px, 100% - 32px);
+	padding: 32px 0;
+}
+
+form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: end;
+}
+
+label {
+	display: grid;
+	gap: 4px;
+}
+
+label.wide {
+	flex-basis: 100%;
+}
+
+textarea {
+	font: inherit;
+	resize: vertical;
+}
+
+output.error {
+	color: #ff6b6b;
+}
+
+#preview svg {
+	max-width: 100%;
+	height: auto;
+	border-radius: 8px;
+}

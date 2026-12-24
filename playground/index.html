@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>@gottheflag/qr playground</title>
+	<link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+	<main>
+		<form id="controls">
+			<label class="wide">Data <textarea id="data" rows="3">https://gottheflag.sa</textarea></label>
+			<label>Level
+				<select id="ecl">
+					<option>L</option>
+					<option selected>M</option>
+					<option>Q</option>
+					<option>H</option>
+				</select>
+			</label>
+			<label>Mask
+				<select id="mask">
+					<option value="">auto</option>
+					<option>0</option>
+					<option>1</option>
+					<option>2</option>
+					<option>3</option>
+					<option>4</option>
+					<option>5</option>
+					<option>6</option>
+					<option>7</option>
+				</select>
+			</label>
+			<label>Shape
+				<select id="shape">
+					<option value="square">square</option>
+					<option value="dot">dot</option>
+				</select>
+			</label>
+			<label>Title
+				<input type="text" id="title" />
+			</label>
+			<label>Scale
+				<input type="number" id="scale" min="1" max="16" value="6" />
+			</label>
+			<label>Margin
+				<input type="number" id="margin" min="0" max="8" value="4" />
+			</label>
+			<label><input id="boost" type="checkbox" /> boost level</label>
+			<label>Foreground
+				<input type="color" id="foreground" value="#000000" />
+			</label>
+			<label>Background
+				<input type="color" id="background" value="#ffffff" />
+			</label>
+		</form>
+		<output id="info"></output>
+		<div id="preview"></div>
+	</main>
+	<script type="module" src="./index.ts"></script>
+</body>
+
+</html>
